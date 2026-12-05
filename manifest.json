@@ -1,18 +1,20 @@
 {
   "name": "Humble New Tab Page: Modern",
   "short_name": "HNTP Modern",
-  "version": "2.1.2",
+  "version": "2.1.4",
   "manifest_version": 3,
   "browser_specific_settings": {
     "gecko": {
       "id": "humble-new-tab-modern@janlosk",
-      "strict_min_version": "134.0",
+      "strict_min_version": "142.0",
       "data_collection_permissions": {
-        "required": ["none"]
+        "required": [
+          "none"
+        ]
       }
     }
   },
-  "description": "A modern, firefox.com-inspired redesign of the classic Humble New Tab Page: bookmarks, most visited and recently closed on a dark purple new tab with vector icons and English/Russian UI.",
+  "description": "A modern, firefox.com-inspired redesign of the classic Humble New Tab Page: bookmarks, most visited and recently closed on a dark purple new tab with vector icons and English, Russian, Ukrainian and Polish UI.",
   "homepage_url": "https://github.com/JanLosk/HumbleNewTabPageModern",
   "icons": {
     "128": "icons/icon_128.png",

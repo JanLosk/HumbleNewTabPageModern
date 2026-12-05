@@ -2,7 +2,9 @@
 
 A modern and stylish fork of the classic [Humble New Tab Page](https://github.com/ibillingsley/HumbleNewTabPage) extension for Firefox ([original on AMO](https://addons.mozilla.org/firefox/addon/humble-new-tab/)). The project is fully restyled to match the visual language of modern Firefox and firefox.com, moved to vector graphics, and extended with useful new settings — while keeping the original's speed, lightweight footprint and flexible column layout.
 
-![Screenshot](media/modern-preview.png)
+![Dark theme](media/preview-main.png)
+
+![Firefox Light theme](media/preview-light.png)
 
 ## ✨ What's different from the original (v1.26.1)
 
@@ -18,13 +20,28 @@ A modern and stylish fork of the classic [Humble New Tab Page](https://github.co
 ### Functionality
 
 * **Favicon provider choice** — DuckDuckGo (the default), Yandex, Google, Favicon Kit, Qwant, direct `favicon.ico` loading, or no network at all. Broken icons automatically fall back to a vector globe.
-* **English and Russian UI** with a language selector: Auto (browser language) / English / Russian.
+* **Multilingual UI** with a language selector: Auto (browser language) / English / Русский / Українська / Polski.
 * **"Recently closed" context menu** — quick access to History (`about:history`) and Clear browsing data (`about:preferences#privacy`).
 * **Fixed-size options panel** — the panel no longer resizes when switching between sections; long sections scroll internally.
 * **Standalone Gecko ID** (`humble-new-tab-modern@janlosk`) — can be installed alongside the original AMO version without conflicts.
-* **Compatibility** — Firefox 134 and later (`strict_min_version: 134`).
+* **Compatibility** — Firefox 142 and later.
 
-Everything else works like the original: drag and drop folders into columns, customize fonts, colors, spacing and animation, import/export settings, custom CSS.
+Everything else works like the original: drag and drop folders into columns, customize fonts, colors, spacing and animation, import/export settings, custom CSS. Like the original, the extension also sets the new tab page as the browser homepage (`chrome_settings_overrides.homepage`).
+
+## 🆚 Side-by-side with the original
+
+| | Original (v1.26.1) | This fork (Modern) |
+|---|---|---|
+| Design | Light 2012-era UI | firefox.com-style dark theme + "Firefox Light" theme |
+| Icons | Bitmap PNGs (Chromium assets) | Vector SVG tinted with the text color |
+| Favicons | Direct `favicon.ico` from every site (default) | DuckDuckGo by default, 6 providers, direct fetch for local/private hosts, vector globe fallback |
+| Settings storage | `localStorage` (isolated per container tab) | `browser.storage.local` (shared, survives site-data cleanup) |
+| Startup | Sequential API calls | Parallel loading + cached layout snapshot (≈3x faster) |
+| Languages | English | English, Russian, Ukrainian, Polish with a selector |
+| Options panel | Resizes when switching sections | Fixed size, sections scroll internally |
+| Recently closed menu | — | History and Clear browsing data shortcuts |
+| Min Firefox | 108 | 142 |
+| Permissions | bookmarks, topSites, tabs, sessions | bookmarks, topSites, tabs, sessions, storage |
 
 ## 📦 Download and install
 

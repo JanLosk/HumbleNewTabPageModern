@@ -1303,8 +1303,10 @@ var themes = {
 };
 var theme = {};
 
-// russian UI strings (translated with Yandex Translate, polished for context)
+// UI strings per locale (ru: translated with Yandex Translate, polished for
+// context; uk/pl: aligned with the Mozilla l10n glossary)
 var STR = {
+	ru: {
 	'New Tab': 'Новая вкладка',
 	'Settings': 'Настройки',
 	'Appearance': 'Оформление',
@@ -1401,38 +1403,240 @@ var STR = {
 	'Options': 'Настройки',
 	'Close': 'Закрыть',
 	'< Empty >': '< Пусто >'
+	},
+	uk: {
+		'New Tab': 'Нова вкладка',
+		'Settings': 'Налаштування',
+		'Appearance': 'Оформлення',
+		'Import/Export': 'Імпорт/Експорт',
+		'Advanced': 'Додатково',
+		'Content': 'Вміст',
+		'Font': 'Шрифт',
+		'Colors': 'Кольори',
+		'Layout': 'Розкладка',
+		'Animation': 'Анімація',
+		'Open links in': 'Відкривати посилання у',
+		'Current tab': 'Поточна вкладка',
+		'New tab': 'Нова вкладка',
+		'New tab (background)': 'Нова вкладка (у фоні)',
+		'Get website icons from': 'Джерело значків сайтів',
+		'Auto (browser language)': 'Автоматично (мова браузера)',
+		'Language': 'Мова',
+		'Lock columns': 'Заблокувати стовпці',
+		'Remember open folders': 'Запам\'ятовувати відкриті папки',
+		'Auto-close folders': 'Автоматично закривати папки',
+		'Show top-level folders': 'Показувати папки верхнього рівня',
+		'Hide options button': 'Приховати кнопку налаштувань',
+		'Most visited': 'Найбільш відвідувані',
+		'Recent bookmarks': 'Останні закладки',
+		'Recently closed': 'Нещодавно закриті',
+		'Number of items': 'Кількість елементів',
+		'Size': 'Розмір',
+		'Weight': 'Насиченість',
+		'Theme': 'Тема',
+		'Text': 'Текст',
+		'Background': 'Фон',
+		'Highlight': 'Підсвічування',
+		'Highlight text': 'Текст підсвічування',
+		'Shadow': 'Тінь',
+		'Item spacing': 'Інтервал між елементами',
+		'Top margin': 'Верхній відступ',
+		'Column width': 'Ширина стовпця',
+		'Align': 'Вирівнювання',
+		'Scale with window size': 'Масштабувати за розміром вікна',
+		'Shadow size': 'Розмір тіні',
+		'Corner roundness': 'Скруглення кутів',
+		'Highlight fade time': 'Час згасання підсвічування',
+		'Folder open time': 'Час відкриття папки',
+		'Background image': 'Фонове зображення',
+		'URL': 'URL-адреса',
+		'Local file': 'Локальний файл',
+		'Original': 'Оригінальний',
+		'Full': 'Заповнити',
+		'Best fit': 'Вписати',
+		'Tiling': 'Повторення',
+		'Tile': 'Замостити',
+		'Horizontal': 'По горизонталі',
+		'Vertical': 'По вертикалі',
+		'None': 'Немає',
+		'Top left': 'Вгорі ліворуч',
+		'Top': 'Вгорі',
+		'Top right': 'Вгорі праворуч',
+		'Left': 'Ліворуч',
+		'Center': 'По центру',
+		'Right': 'Праворуч',
+		'Bottom left': 'Внизу ліворуч',
+		'Bottom': 'Внизу',
+		'Bottom right': 'Внизу праворуч',
+		'Export Settings': 'Експорт налаштувань',
+		'Import Settings': 'Імпорт налаштувань',
+		'Generated CSS': 'Згенерований CSS',
+		'Custom CSS': 'Власний CSS',
+		'Thin': 'Тонкий',
+		'Extra Light': 'Дуже світлий',
+		'Light': 'Світлий',
+		'Regular': 'Звичайний',
+		'Medium': 'Середній',
+		'Semi Bold': 'Напівжирний',
+		'Bold': 'Жирний',
+		'Extra Bold': 'Дуже жирний',
+		'Heavy': 'Щільний',
+		'Open all links in folder': 'Відкрити всі посилання у папці',
+		'History': 'Історія',
+		'Clear browsing data': 'Очистити дані браузера',
+		'Create new column': 'Створити новий стовпець',
+		'Move folder up': 'Перемістити папку вгору',
+		'Move folder down': 'Перемістити папку вниз',
+		'Move folder left': 'Перемістити папку ліворуч',
+		'Move folder right': 'Перемістити папку праворуч',
+		'Remove folder': 'Прибрати папку',
+		'Move column left': 'Перемістити стовпець ліворуч',
+		'Move column right': 'Перемістити стовпець праворуч',
+		'Remove column': 'Прибрати стовпець',
+		'Paste exported settings here': 'Вставте експортовані налаштування сюди',
+		'Import successful!': 'Імпорт успішно завершено!',
+		'Import error! Please check if your settings are valid JSON.': 'Помилка імпорту! Перевірте, чи є налаштування коректним JSON.',
+		'Image must be less than 2 MB.': 'Розмір зображення не може перевищувати 2 МБ.',
+		'Reset to default': 'Відновити типове значення',
+		'Options': 'Налаштування',
+		'Close': 'Закрити',
+		'< Empty >': '< Порожньо >'
+	},
+	pl: {
+		'New Tab': 'Nowa karta',
+		'Settings': 'Ustawienia',
+		'Appearance': 'Wygląd',
+		'Import/Export': 'Import/Eksport',
+		'Advanced': 'Zaawansowane',
+		'Content': 'Zawartość',
+		'Font': 'Czcionka',
+		'Colors': 'Kolory',
+		'Layout': 'Układ',
+		'Animation': 'Animacja',
+		'Open links in': 'Otwieraj odnośniki w',
+		'Current tab': 'Bieżąca karta',
+		'New tab': 'Nowa karta',
+		'New tab (background)': 'Nowa karta (w tle)',
+		'Get website icons from': 'Źródło ikon stron',
+		'Auto (browser language)': 'Automatycznie (język przeglądarki)',
+		'Language': 'Język',
+		'Lock columns': 'Zablokuj kolumny',
+		'Remember open folders': 'Zapamiętuj otwarte foldery',
+		'Auto-close folders': 'Automatycznie zamykaj foldery',
+		'Show top-level folders': 'Pokazuj foldery najwyższego poziomu',
+		'Hide options button': 'Ukryj przycisk ustawień',
+		'Most visited': 'Najczęściej odwiedzane',
+		'Recent bookmarks': 'Ostatnie zakładki',
+		'Recently closed': 'Ostatnio zamknięte',
+		'Number of items': 'Liczba elementów',
+		'Size': 'Rozmiar',
+		'Weight': 'Grubość',
+		'Theme': 'Motyw',
+		'Text': 'Tekst',
+		'Background': 'Tło',
+		'Highlight': 'Wyróżnienie',
+		'Highlight text': 'Tekst wyróżnienia',
+		'Shadow': 'Cień',
+		'Item spacing': 'Odstępy między elementami',
+		'Top margin': 'Margines górny',
+		'Column width': 'Szerokość kolumny',
+		'Align': 'Wyrównanie',
+		'Scale with window size': 'Skaluj według rozmiaru okna',
+		'Shadow size': 'Rozmiar cienia',
+		'Corner roundness': 'Zaokrąglenie narożników',
+		'Highlight fade time': 'Czas zanikania wyróżnienia',
+		'Folder open time': 'Czas otwierania folderu',
+		'Background image': 'Obraz tła',
+		'URL': 'Adres URL',
+		'Local file': 'Plik lokalny',
+		'Original': 'Oryginalny',
+		'Full': 'Wypełnij',
+		'Best fit': 'Dopasuj',
+		'Tiling': 'Powtarzanie',
+		'Tile': 'Powtarzaj',
+		'Horizontal': 'Poziomo',
+		'Vertical': 'Pionowo',
+		'None': 'Brak',
+		'Top left': 'Lewy górny',
+		'Top': 'Góra',
+		'Top right': 'Prawy górny',
+		'Left': 'Lewo',
+		'Center': 'Środek',
+		'Right': 'Prawo',
+		'Bottom left': 'Lewy dolny',
+		'Bottom': 'Dół',
+		'Bottom right': 'Prawy dolny',
+		'Export Settings': 'Eksport ustawień',
+		'Import Settings': 'Import ustawień',
+		'Generated CSS': 'Wygenerowany CSS',
+		'Custom CSS': 'Niestandardowy CSS',
+		'Thin': 'Cienki',
+		'Extra Light': 'Bardzo lekki',
+		'Light': 'Lekki',
+		'Regular': 'Zwykły',
+		'Medium': 'Średni',
+		'Semi Bold': 'Półgruby',
+		'Bold': 'Pogrubiony',
+		'Extra Bold': 'Bardzo pogrubiony',
+		'Heavy': 'Ciężki',
+		'Open all links in folder': 'Otwórz wszystkie odnośniki w folderze',
+		'History': 'Historia',
+		'Clear browsing data': 'Wyczyść dane przeglądania',
+		'Create new column': 'Utwórz nową kolumnę',
+		'Move folder up': 'Przenieś folder w górę',
+		'Move folder down': 'Przenieś folder w dół',
+		'Move folder left': 'Przenieś folder w lewo',
+		'Move folder right': 'Przenieś folder w prawo',
+		'Remove folder': 'Usuń folder',
+		'Move column left': 'Przenieś kolumnę w lewo',
+		'Move column right': 'Przenieś kolumnę w prawo',
+		'Remove column': 'Usuń kolumnę',
+		'Paste exported settings here': 'Wklej tutaj wyeksportowane ustawienia',
+		'Import successful!': 'Import zakończony pomyślnie!',
+		'Import error! Please check if your settings are valid JSON.': 'Błąd importu! Sprawdź, czy ustawienia mają poprawny format JSON.',
+		'Image must be less than 2 MB.': 'Obraz musi mieć mniej niż 2 MB.',
+		'Reset to default': 'Przywróć wartość domyślną',
+		'Options': 'Ustawienia',
+		'Close': 'Zamknij',
+		'< Empty >': '< Pusto >'
+	}
 };
 
 var lang = 'en';
 
 // translate a string for the current language
 function L(s) {
-	return lang === 'ru' && STR.hasOwnProperty(s) ? STR[s] : s;
+	var dict = STR[lang];
+	return dict && dict.hasOwnProperty(s) ? dict[s] : s;
 }
 
 // resolve language setting and translate static markup
 function initLanguage() {
 	var pref = getConfig('language');
-	lang = (pref === 'ru' || pref === 'en') ? pref :
-		((navigator.language || 'en').substring(0, 2).toLowerCase() === 'ru' ? 'ru' : 'en');
+	if (pref === 'ru' || pref === 'uk' || pref === 'pl' || pref === 'en')
+		lang = pref;
+	else {
+		var nav = (navigator.language || 'en').substring(0, 2).toLowerCase();
+		lang = (nav === 'ru' || nav === 'uk' || nav === 'pl') ? nav : 'en';
+	}
 	document.documentElement.lang = lang;
 	document.title = L(document.title);
-	if (lang === 'ru') {
+	if (lang !== 'en' && STR[lang]) {
 		var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null, false);
 		var nodes = [];
 		while (walker.nextNode()) nodes.push(walker.currentNode);
 		for (var i = 0; i < nodes.length; i++) {
 			var text = nodes[i].nodeValue;
 			var trimmed = text.trim();
-			if (trimmed && STR.hasOwnProperty(trimmed))
-				nodes[i].nodeValue = text.replace(trimmed, STR[trimmed]);
+			if (trimmed && STR[lang].hasOwnProperty(trimmed))
+				nodes[i].nodeValue = text.replace(trimmed, STR[lang][trimmed]);
 		}
 		var attrs = document.querySelectorAll('[title], [placeholder]');
 		for (var j = 0; j < attrs.length; j++) {
-			if (attrs[j].title && STR.hasOwnProperty(attrs[j].title))
-				attrs[j].title = STR[attrs[j].title];
-			if (attrs[j].placeholder && STR.hasOwnProperty(attrs[j].placeholder))
-				attrs[j].placeholder = STR[attrs[j].placeholder];
+			if (attrs[j].title && STR[lang].hasOwnProperty(attrs[j].title))
+				attrs[j].title = STR[lang][attrs[j].title];
+			if (attrs[j].placeholder && STR[lang].hasOwnProperty(attrs[j].placeholder))
+				attrs[j].placeholder = STR[lang][attrs[j].placeholder];
 		}
 	}
 }
@@ -1493,7 +1697,8 @@ function getStyle(key, value) {
 		case 'font_weight':
 			return '#main a { font-weight: ' + value + '; }';
 		case 'font_color':
-			return '#main a { color: ' + value + '; }';
+			// folder titles have a stronger base rule and must be overridden too
+			return '#main a, #main a.folder { color: ' + value + '; }';
 		case 'background_color':
 			return 'body { background-color: ' + value + '; background-image: none; }';
 		case 'background_image':
